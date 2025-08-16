@@ -1,0 +1,28 @@
+{
+    "services": [
+        {
+            "type": "docker",
+            "name": "postgres",
+            "description": "PostgreSQL database container"
+        },
+        {
+            "type": "systemd",
+            "name": "nginx",
+            "description": "Nginx web server"
+        },
+        {
+            "type": "systemd",
+            "name": "gunicorn",
+            "description": "Gunicorn web server"
+        }
+    ],
+    "recipients": ["your@email.com"],
+    "mail_server": {
+        "host": "host",
+        "port": 587,
+        "user": "your@email.com",
+        "password": "your_password",
+        "use_tls": true,
+        "default_from_email": "your@email.com"
+    }
+}

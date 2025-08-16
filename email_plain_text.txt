@@ -1,0 +1,10 @@
+*** SERVER HEALTH CHECK ALERT ***
+
+Time: $timestamp
+
+$unhealthy_services
+
+>>> Please investigate these services immediately. <<<
+
+---
+This is an automated alert from the Server Health Watchdog.
